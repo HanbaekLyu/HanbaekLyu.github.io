@@ -219,6 +219,12 @@ ol.pubs li::before {
   color: var(--accent);
   font-weight: 600;
 }
+.term-list .thesis {
+  display: block;
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
 
 /* ===== People columns ===== */
 .cols { columns: 2; column-gap: 40px; }
